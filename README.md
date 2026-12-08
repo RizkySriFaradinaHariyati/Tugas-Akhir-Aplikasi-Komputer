@@ -26,8 +26,8 @@ Repositori ini dibuat sebagai dokumentasi dan media pengumpulan hasil tugas akhi
 * Dokumen Akhir: [TugasAplikom1Rizky25030630002.pdf](TugasAplikom1Rizky25030630002.pdf)
 
 ### 2. Pengenalan Software Euler Math Toolbox
-* Dokumen Akhir: [Pengenalan_Euler_Math_Toolbox.pdf](Pengenalan_Euler_Math_Toolbox.pdf) | [TugasAplikom2Rizky25030630002.pdf](TugasAplikom2Rizky25030630002.pdf)
-* File Pendukung: [EMT Pengenalan EMT Rizky.en](EMT%20Pengenalan%20EMT%20Rizky.en) | [Pengenalan EMT.zip](Pengenalan%20EMT.zip)
+* Dokumen Akhir: [EMT00-FisrtSteps.pdf](Tugas2/EMT00-FisrtSteps.pdf)
+* File Pendukung: [EMT00-FisrtSteps.en](Tugas2/EMT00-FisrtSteps.en) | [EMT00-FisrtSteps.tex](Tugas2/EMT00-FisrtSteps.tex) | [Image tugas 1.zip](Tugas2/Image%20tugas%201.zip)
 
 ### 3. Penggunaan Software EMT untuk Aljabar
 * Dokumen Akhir: [ALJABAR_RIZKY.pdf](ALJABAR_RIZKY.pdf) | [TugasAplikom3Rizky25030630002.pdf](TugasAplikom3Rizky25030630002.pdf)
